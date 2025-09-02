@@ -27,15 +27,6 @@ With **9+ years of professional experience** in frontend/UI development, I speci
 
 ---
 
-## 📊 GitHub Highlights  
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=your-github-username&show_icons=true&theme=radical" height="150" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=your-github-username&layout=compact&theme=radical" height="150" />
-</p>  
-
----
-
 ## 🤝 Let’s Connect  
 
 💼 [LinkedIn](https://www.linkedin.com/in/anushika22//)  
